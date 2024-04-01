@@ -6,3 +6,6 @@ Welcome to the VRO wiki!
 > * [Navigator](https://github.com/devaro95/vro/wiki/2.-Starting#navigator)
 > * [Screen](https://github.com/devaro95/vro/wiki/2.-Starting#screen)
 2. [First Steps](https://github.com/devaro95/vro/wiki/2.-First-Steps)
+> * [Using the State](https://github.com/devaro95/vro/wiki/2.-First-Steps#using-the-state)
+> * [Adding a Navigator](https://github.com/devaro95/vro/wiki/2.-First-Steps#adding-a-navigator)
+> * [Creating the Events](https://github.com/devaro95/vro/wiki/2.-First-Steps#creating-the-events)
