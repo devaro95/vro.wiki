@@ -9,3 +9,5 @@
 > * [Using the State](https://github.com/devaro95/vro/wiki/2.-First-Steps#using-the-state)
 > * [Adding a Navigator](https://github.com/devaro95/vro/wiki/2.-First-Steps#adding-a-navigator)
 > * [Creating the Events](https://github.com/devaro95/vro/wiki/2.-First-Steps#creating-the-events)
+> * [The Screen](https://github.com/devaro95/vro/wiki/2.-First-Steps#the-screen)
+> * [The ViewModel 🔥](https://github.com/devaro95/vro/wiki/2.-First-Steps#the-viewmodel)
