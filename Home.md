@@ -6,6 +6,7 @@
 > * [Navigator](https://github.com/devaro95/vro/wiki/1.-Starting#navigator)
 > * [Screen](https://github.com/devaro95/vro/wiki/1.-Starting#screen)
 2. [First Steps](https://github.com/devaro95/vro/wiki/2.-First-Steps)
+> * [The Activity](https://github.com/devaro95/vro/wiki/2.-First-Steps#the-activity)
 > * [The State](https://github.com/devaro95/vro/wiki/2.-First-Steps#the-state)
 > * [The Navigator](https://github.com/devaro95/vro/wiki/2.-First-Steps#the-navigator)
 > * [The Events](https://github.com/devaro95/vro/wiki/2.-First-Steps#the-events)
