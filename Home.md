@@ -1,4 +1,4 @@
-Welcome to the VRO wiki!
+# Welcome to the VRO wiki!
 1. [Starting](https://github.com/devaro95/vro/wiki/2.-Starting)
 > * [State](https://github.com/devaro95/vro/wiki/2.-Starting#state)
 > * [Events](https://github.com/devaro95/vro/wiki/2.-Starting#events)
