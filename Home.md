@@ -1,4 +1,4 @@
-# 🤝 Welcome to the VRO wiki!
+# Welcome to the VRO wiki!
 
 # 🌟 [Starting](https://github.com/devaro95/vro/wiki/1.-Starting) 
 * [State](https://github.com/devaro95/vro/wiki/1.-Starting#state)
