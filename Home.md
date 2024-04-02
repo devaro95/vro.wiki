@@ -13,3 +13,6 @@
 > * [The Screen](https://github.com/devaro95/vro/wiki/2.-First-Steps#the-screen)
 > * [The ViewModel](https://github.com/devaro95/vro/wiki/2.-First-Steps#the-viewmodel-)
 # 3. [Customization Options](https://github.com/devaro95/vro/wiki/3.-Customization-Options) 🎨 
+> * [Theme](https://github.com/devaro95/vro/wiki/3.-Customization-Options#theme)
+> * [BottomBar](https://github.com/devaro95/vro/wiki/3.-Customization-Options#bottombar)
+> * [TopBar](https://github.com/devaro95/vro/wiki/3.-Customization-Options#topbar)
