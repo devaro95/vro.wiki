@@ -1,11 +1,11 @@
 # Welcome to the VRO wiki!
 
 ## 🌟 [Starting](https://github.com/devaro95/vro/wiki/1.-Starting-%F0%9F%8C%9F) 
-* [State](https://github.com/devaro95/vro/wiki/1.-Starting#state)
-* [Events](https://github.com/devaro95/vro/wiki/1.-Starting#events)
-* [ViewModel](https://github.com/devaro95/vro/wiki/1.-Starting#view-model)
-* [Navigator](https://github.com/devaro95/vro/wiki/1.-Starting#navigator)
-* [Screen](https://github.com/devaro95/vro/wiki/1.-Starting#screen)
+* [State](https://github.com/devaro95/vro/wiki/1.-Starting-%F0%9F%8C%9F#state)
+* [Events](https://github.com/devaro95/vro/wiki/1.-Starting-%F0%9F%8C%9F#events)
+* [ViewModel](https://github.com/devaro95/vro/wiki/1.-Starting-%F0%9F%8C%9F#viewmodel)
+* [Navigator](https://github.com/devaro95/vro/wiki/1.-Starting-%F0%9F%8C%9F#navigator)
+* [Screen](https://github.com/devaro95/vro/wiki/1.-Starting-%F0%9F%8C%9F#screen)
 ## 🚀 [First Steps](https://github.com/devaro95/vro/wiki/2.-First-Steps) 
 * [The Activity](https://github.com/devaro95/vro/wiki/2.-First-Steps#the-activity)
 * [The State](https://github.com/devaro95/vro/wiki/2.-First-Steps#the-state)
