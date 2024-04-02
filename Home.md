@@ -1,6 +1,6 @@
 # Welcome to the VRO wiki!
 
-## 🌟 [Starting](https://github.com/devaro95/vro/wiki/1.-Starting) 
+## 🌟 [Starting](https://github.com/devaro95/vro/wiki/-Starting) 
 * [State](https://github.com/devaro95/vro/wiki/1.-Starting#state)
 * [Events](https://github.com/devaro95/vro/wiki/1.-Starting#events)
 * [ViewModel](https://github.com/devaro95/vro/wiki/1.-Starting#view-model)
