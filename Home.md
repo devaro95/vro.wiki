@@ -12,3 +12,4 @@
 > * [The Events](https://github.com/devaro95/vro/wiki/2.-First-Steps#the-events)
 > * [The Screen](https://github.com/devaro95/vro/wiki/2.-First-Steps#the-screen)
 > * [The ViewModel 🔥](https://github.com/devaro95/vro/wiki/2.-First-Steps#the-viewmodel-)
+3. [Activity Options](https://github.com/devaro95/vro/wiki/3.-Activity-Options)
