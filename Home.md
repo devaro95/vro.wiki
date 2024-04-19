@@ -13,7 +13,7 @@
 * [The Navigator](https://github.com/devaro95/vro/wiki/2.-First-Steps#the-navigator)
 * [The Events](https://github.com/devaro95/vro/wiki/2.-First-Steps#the-events)
 * [The Screen](https://github.com/devaro95/vro/wiki/2.-First-Steps#the-screen)
-* [The ViewModel](https://github.com/devaro95/vro/wiki/2.-First-Steps#the-viewmodel-)
+* [The ViewModel](https://github.com/devaro95/vro/wiki/2.-First-Steps-%F0%9F%9A%80#the-viewmodel-)
 ## 🎨 [Customization Options](https://github.com/devaro95/vro/wiki/3.-Customization-Options) 
 * [Theme](https://github.com/devaro95/vro/wiki/3.-Customization-Options#theme)
 * [BottomBar](https://github.com/devaro95/vro/wiki/3.-Customization-Options#bottombar)
