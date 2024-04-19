@@ -7,7 +7,7 @@
 * [Navigator](https://github.com/devaro95/vro/wiki/1.-Starting-%F0%9F%8C%9F#navigator)
 * [Screen](https://github.com/devaro95/vro/wiki/1.-Starting-%F0%9F%8C%9F#screen)
 * [Section](https://github.com/devaro95/vro/wiki/1.-Starting-%F0%9F%8C%9F#section)
-## 🚀 [First Steps](https://github.com/devaro95/vro/wiki/2.-First-Steps) 
+## 🚀 [First Steps](https://github.com/devaro95/vro/wiki/2.-First-Steps-%F0%9F%9A%80) 
 * [The Activity](https://github.com/devaro95/vro/wiki/2.-First-Steps-%F0%9F%9A%80#the-activity)
 * [The State](https://github.com/devaro95/vro/wiki/2.-First-Steps-%F0%9F%9A%80#the-state)
 * [The Navigator](https://github.com/devaro95/vro/wiki/2.-First-Steps-%F0%9F%9A%80#the-navigator)
