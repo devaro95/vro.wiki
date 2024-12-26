@@ -1,3 +1,4 @@
+# **UPDATE TO 1.7.0**
 - VROSections has been deleted.
 - VROViewModelBasics added to encapsulate all the viewmodel common logic.
 - Starter logic updated.
